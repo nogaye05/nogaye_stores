@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> ma page de produits </title>
+
+    <!-- Import des icônes Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fdfaf6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #e9e1d2;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 20px;
+        }
+        .product {
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            margin: 10px;
+            padding: 15px;
+            width: 220px;
+            text-align: center;
+        }
+        .product img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .product h2 {
+            font-size: 18px;
+            margin: 10px 0 5px 0;
+        }
+        .product p {
+            margin: 0;
+            font-size: 16px;
+            color: #555;
+        }
+        .contacts {
+            background-color: #eedfc2;
+            padding: 20px;
+            text-align: center;
+        }
+        .contacts a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #333;
+            font-weight: bold;
+            text-decoration: none;
+            margin: 8px 12px;
+            font-size: 16px;
+        }
+        .contacts i {
+            font-size: 20px;
+        }
+        .fa-whatsapp {
+            color: #25D366;
+        }
+        .fa-instagram {
+            color: #E1306C;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>saluuut et Bienvenue  dans nogay's store
+            <h1>&#127881;</h1>
+            <style>
+            @media (max-width: 700px) {
+              .products {
+                flex-direction: column;
+                align-items: center;
+              }
+              .product {
+                width: 90%;
+                max-width: 350px;
+              }
+              header h1 {
+                font-size: 22px;
+              }
+              .contacts h2 {
+                font-size: 18px;
+              }
+              .contacts a {
+                font-size: 15px;
+              }
+            }
+            @media (max-width: 400px) {
+              header {
+                padding: 10px;
+              }
+              .product {
+                padding: 10px;
+              }
+              .contacts {
+                padding: 10px;
+              }
+            }
+            </style>
+        </h1>
+        <br> voici mes produits
+    </header>
+
+    <section class="products">
+        <div class="product">
+            <img src="Copie de seyni.png" alt="Cahiers personnalisés">
+            <h2>Cahiers personnalisés</h2>
+            <p>Feuilles blanches, designs uniques</p>
+            <p> prix : 1200 fcfa pour le 100 pages <br>
+              <br> 2000 fcfa pour le 200 pages
+            </p>
+        </div>
+        <div class="product">
+            <img src="https://www.pngmart.com/files/15/Casio-Scientific-Calculator-Transparent-PNG-279x279.png" alt="Calculatrices scientifiques">
+            <h2>Calculatrices scientifiques</h2>
+            <p>Pour vos études et examens</p>
+            <p>  Prix : 4700 fcfa</p>
+        </div>
+    </section>
+
+    <section class="contacts">
+        <h2>Contactez-moi pour vos commande</h2>
+        <a href="https://wa.me/229769006946" target="_blank">
+            <i class="fab fa-whatsapp"></i> 76 9006946
+        </a>
+        <a href="https://www.instagram.com/nogaye___sy/" target="_blank">
+            <i class="fab fa-instagram"></i> nogaye___sy
+        </a>
+    </section>
+</body>
+</html>
